@@ -1,0 +1,12 @@
+{
+  "name": "nodejs-crash-course",
+  "version": "1.0.0",
+  "description": "The crash course of Node to learn JavaScript for servers.",
+  "license": "ISC",
+  "author": "Chance A",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": " "
+  }
+}
